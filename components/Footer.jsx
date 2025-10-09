@@ -39,7 +39,9 @@ export default function Footer() {
           <Typography variant="subtitle1" sx={{ fontWeight: "bold", mb: 1 }}>
             Get in Touch
           </Typography>
-          <Typography variant="body2">Email: info@ramerchants.com</Typography>
+          <Typography variant="body2">
+            Email: <a href="mailto:cody@ramerchants.com" style={{ color: 'inherit', textDecoration: 'underline' }}>cody@ramerchants.com</a>
+          </Typography>
           <Typography variant="body2">Phone: +18013614407</Typography>
           <Box sx={{ mt: 1 }}>
             <IconButton color="inherit" href="https://facebook.com">
