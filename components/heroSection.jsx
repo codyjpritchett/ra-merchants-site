@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Box, Grid, Typography, Button } from "@mui/material";
-import Image from 'next/image';
+import Image from "next/image";
 
 export default function HeroSection() {
   const [hoveredLetter, setHoveredLetter] = useState(null);
@@ -14,8 +14,8 @@ export default function HeroSection() {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start',
+        behavior: "smooth",
+        block: "start",
       });
     }
   };
@@ -49,7 +49,8 @@ export default function HeroSection() {
           linear-gradient(-45deg, #0D1B2A, #1A2A3A, #9C4421, #C89D34)
         `,
         backgroundSize: "300px 300px, 400% 400%",
-        animation: "gradientMove 25s ease infinite, textureFloat 30s ease-in-out infinite",
+        animation:
+          "gradientMove 25s ease infinite, textureFloat 30s ease-in-out infinite",
       }}
     >
       {/* Slower Animation Keyframes */}
@@ -133,7 +134,7 @@ export default function HeroSection() {
               mb: 3,
               fontSize: { xs: "2.5rem", md: "4rem" },
               lineHeight: 1.1,
-              textAlign: {xs: "center", md: "start"},
+              textAlign: { xs: "center", md: "start" },
               animationDelay: "0.2s",
               opacity: 0,
               animationFillMode: "forwards",
@@ -145,15 +146,21 @@ export default function HeroSection() {
                   <span
                     key={`${wordIndex}-${letterIndex}`}
                     className="letter-hover"
-                    onMouseEnter={() => handleLetterHover(wordIndex, letterIndex)}
+                    onMouseEnter={() =>
+                      handleLetterHover(wordIndex, letterIndex)
+                    }
                     onMouseLeave={handleMouseLeave}
                     style={{
-                      display: 'inline-block',
-                      transition: 'all 0.3s ease',
-                      transform: hoveredLetter === `${wordIndex}-${letterIndex}` ? 'translateY(-2px)' : 'translateY(0)',
-                      textShadow: hoveredLetter === `${wordIndex}-${letterIndex}` 
-                        ? '0 0 20px rgba(200, 157, 52, 0.9), 0 0 30px rgba(200, 157, 52, 0.7)'
-                        : 'none'
+                      display: "inline-block",
+                      transition: "all 0.3s ease",
+                      transform:
+                        hoveredLetter === `${wordIndex}-${letterIndex}`
+                          ? "translateY(-2px)"
+                          : "translateY(0)",
+                      textShadow:
+                        hoveredLetter === `${wordIndex}-${letterIndex}`
+                          ? "0 0 20px rgba(200, 157, 52, 0.9), 0 0 30px rgba(200, 157, 52, 0.7)"
+                          : "none",
                     }}
                   >
                     {letter}
@@ -175,7 +182,7 @@ export default function HeroSection() {
               fontSize: { xs: "1rem", md: "1.6rem" },
               opacity: 0.8,
               fontFamily: "'Inter', sans-serif",
-              textAlign: {xs: "center", md: "start"},
+              textAlign: { xs: "center", md: "start" },
               fontWeight: 300,
               animationDelay: "0.4s",
               opacity: 0,
@@ -184,50 +191,59 @@ export default function HeroSection() {
           >
             Connecting the world under one sun with dignity.
           </Typography>
-          
-          <Grid container spacing={3} className="fade-in-up" sx={{ animationDelay: "0.6s", opacity: 0, animationFillMode: "forwards" }}>
+
+          <Grid
+            container
+            spacing={3}
+            className="fade-in-up"
+            sx={{
+              animationDelay: "0.6s",
+              opacity: 0,
+              animationFillMode: "forwards",
+            }}
+          >
             <Grid item>
               <Button
-                variant="outlined"
+                variant="contained"
                 className="button-glow"
-                onClick={() => scrollToSection('profile-section')}
+                onClick={() => scrollToSection("contact-section")}
                 sx={{
-                  borderColor: "#C89D34",
-                  color: "#C89D34",
-                  scale: {xs: 0.7, md: 1},
-                  px: 4,
-                  py: 1.5,
-                  mx: {md: 0, xs: 4},
-                  fontWeight: "bold",
-                  fontSize: "1.1rem",
-                  borderWidth: 2,
+                  backgroundColor: "#C89D34",
+                  color: "#0D1B2A",
+                  scale: { xs: 0.78, md: 1 },
+                  px: 5,
+                  py: 1.6,
+                  mx: { md: 0, xs: 2 },
+                  fontWeight: "700",
+                  fontSize: { xs: "0.95rem", md: "1.05rem" },
+                  borderWidth: 0,
                   position: "relative",
-                  transition: "all 0.3s ease",
+                  boxShadow: "0 12px 30px rgba(200, 157, 52, 0.25)",
+                  transition: "all 0.28s ease",
                   "&:hover": {
-                    backgroundColor: "#C89D34",
-                    color: "#0D1B2A",
-                    transform: "translateY(-2px)",
-                    boxShadow: "0 10px 20px rgba(200, 157, 52, 0.3)",
+                    backgroundColor: "#D4AF37",
+                    transform: "translateY(-3px)",
+                    boxShadow: "0 18px 40px rgba(200,157,52,0.35)",
                   },
                 }}
               >
-                Submit Your Profile
+                Connect with Us
               </Button>
             </Grid>
             <Grid item>
               <Button
                 variant="outlined"
                 className="button-glow"
-                onClick={() => scrollToSection('contact-section')}
+                onClick={() => scrollToSection("profile-section")}
                 sx={{
                   borderColor: "#9C4421",
                   color: "#9C4421",
-                  scale: {xs: 0.7, md: 1},
-                  px: 9.5,
+                  scale: { xs: 0.75, md: 1 },
+                  px: 6,
                   py: 1.5,
-                  mx: {md: 0, xs: 4},
+                  mx: { md: 0, xs: 2 },
                   fontWeight: "bold",
-                  fontSize: "1.1rem",
+                  fontSize: "1.05rem",
                   borderWidth: 2,
                   position: "relative",
                   transition: "all 0.3s ease",
@@ -239,7 +255,7 @@ export default function HeroSection() {
                   },
                 }}
               >
-                Contact Us
+                Submit Your Profile
               </Button>
             </Grid>
           </Grid>
@@ -254,7 +270,8 @@ export default function HeroSection() {
           right: "15%",
           width: "100px",
           height: "100px",
-          background: "radial-gradient(circle, rgba(200,157,52,0.1) 0%, transparent 70%)",
+          background:
+            "radial-gradient(circle, rgba(200,157,52,0.1) 0%, transparent 70%)",
           borderRadius: "50%",
           animation: "pulseSun 6s ease-in-out infinite",
           "@keyframes pulseSun": {

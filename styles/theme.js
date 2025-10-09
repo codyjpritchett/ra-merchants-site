@@ -7,7 +7,7 @@ const theme = createTheme({
     },
     background: {
       default: "#0D1B2A", // Deep Navy
-      paper: "#FAF9F6",   // Parchment
+      paper: "#FAF9F6", // Parchment
     },
     secondary: {
       main: "#9C4421", // Burnt Orange
@@ -18,24 +18,26 @@ const theme = createTheme({
     },
   },
   typography: {
-    fontFamily: "'Open Sans', sans-serif",
+    fontFamily:
+      "var(--font-sans), system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial",
     h1: {
-      fontFamily: "'Merriweather', serif",
+      fontFamily: "var(--font-serif), 'Merriweather', serif",
       fontWeight: 700,
       fontSize: "3rem",
     },
     h2: {
-      fontFamily: "'Merriweather', serif",
+      fontFamily: "var(--font-serif), 'Merriweather', serif",
       fontWeight: 700,
       fontSize: "2.25rem",
     },
     h3: {
-      fontFamily: "'Merriweather', serif",
+      fontFamily: "var(--font-serif), 'Merriweather', serif",
       fontWeight: 700,
       fontSize: "1.75rem",
     },
     body1: {
       fontSize: "1rem",
+      lineHeight: 1.7,
     },
     body2: {
       fontSize: "0.875rem",
